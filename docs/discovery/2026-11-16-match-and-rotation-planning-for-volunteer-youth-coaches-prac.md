@@ -30,11 +30,11 @@ coach-planner today is a client-only PWA with no backend or accounts (ADR 0001).
 |---|---|---|---|---|---|---|
 | Pre-match rotation plan | yes | yes | yes | yes | yes | yes |
 | Positions/formations | yes | yes | yes | drag-and-drop swaps | not stated | yes |
-| Live clock / in-match re-plan | yes | yes | yes | yes | yes | no live clock or timer found in `src` (a "live view" is mentioned in the help text; not checked further) |
+| Live clock / in-match re-plan | not stated | re-plan only (injury, late arrival) | yes | not stated | yes | no live clock or timer found in `src` (a "live view" is mentioned in the help text; not checked further) |
 | Season/tournament minutes | not stated | not stated | yes | not stated | yes | partly: tournament plans share one roster across matches (`TournamentPlan`); no cross-plan season totals found |
 | Accounts needed | no | not stated | yes (sign-in) | no | no | no |
 | Offline | yes | not stated | not stated | yes | PWA, localStorage | yes (PWA) |
-| Sharing | printable plan, parent report | not stated | match info for parents (comparison page) | none (no cloud sync) | not stated | share URL, print |
+| Sharing | printable plan, parent report | not stated | not stated | none (no cloud sync) | not stated | share URL, print |
 | Norwegian UI | no (German available) | no | no | English listing | yes | no: UI strings are English, no i18n found in `src` |
 
 ## What is uncertain or was not found
@@ -57,7 +57,7 @@ These searches, approved by someone on the team, were sent to the search service
 
 ## Sources
 
-The pages the run fetched, each once. Their text is not kept here: the hash is of the text as it was read. Each title is the page's own. What the search service answered is not kept, here or anywhere.
+The pages the run fetched, each once. Three pitch-planner.app blog addresses returned the same title and hash, so they are most likely one page under three addresses and count as one source. Their text is not kept here: the hash is of the text as it was read. Each title is the page's own. What the search service answered is not kept, here or anywhere.
 
 | Address | Title | Retrieved | SHA-256 of the text |
 |---|---|---|---|

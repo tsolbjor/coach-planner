@@ -8,11 +8,11 @@ Apps in this niche pitch the plan as something to show parents (a playing-time r
 
 ## Decide whether to support live in-match substitution tracking
 Labels: discovery
-Most comparable rotation apps collected offer a match clock with per-player minutes and re-planning after injury or late arrival, and vendors present this as the main reason to leave paper and spreadsheets. The product owner should decide whether coach-planner stays a pre-match planner or adds this. Rests on https://pitch-planner.app/soccer-substitution-tracker-comparison/ and https://www.subnowapp.com/ (2026-11-16).
+Some comparable rotation apps collected (Pitch Planner, and the open-source spilletid) offer a match clock with per-player minutes, and SubNow re-plans after injury or late arrival; vendors present this as the main reason to leave paper and spreadsheets. The product owner should decide whether coach-planner stays a pre-match planner or adds this. Rests on https://pitch-planner.app/soccer-substitution-tracker-comparison/ and https://www.subnowapp.com/ (2026-11-16).
 
 ## Check that late arrivals and injuries can be handled by re-planning the remaining match
 Labels: discovery
-SubNow and Coach Meister advertise recalculating the plan when players arrive late or are injured. Verify how the scheduler's locked history and pins support this, and whether the flow is quick enough on a sideline. Rests on https://www.subnowapp.com/ (2026-11-16).
+SubNow advertises recalculating the plan when players arrive late or are injured. Verify how the scheduler's locked history and pins support this, and whether the flow is quick enough on a sideline. Rests on https://www.subnowapp.com/ (2026-11-16).
 
 ## Support several teams and per-team squads
 Labels: enhancement
