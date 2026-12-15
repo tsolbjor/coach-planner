@@ -30,18 +30,18 @@ coach-planner today is a client-only PWA with no backend or accounts (ADR 0001).
 |---|---|---|---|---|---|---|
 | Pre-match rotation plan | yes | yes | yes | yes | yes | yes |
 | Positions/formations | yes | yes | yes | drag-and-drop swaps | not stated | yes |
-| Live clock / in-match re-plan | yes | yes | yes | yes | yes | not stated in the repo summary |
-| Season/tournament minutes | not stated | not stated | yes | not stated | yes | not stated |
+| Live clock / in-match re-plan | yes | yes | yes | yes | yes | no live clock or timer found in `src` (a "live view" is mentioned in the help text; not checked further) |
+| Season/tournament minutes | not stated | not stated | yes | not stated | yes | partly: tournament plans share one roster across matches (`TournamentPlan`); no cross-plan season totals found |
 | Accounts needed | no | not stated | yes (sign-in) | no | no | no |
 | Offline | yes | not stated | not stated | yes | PWA, localStorage | yes (PWA) |
 | Sharing | printable plan, parent report | not stated | match info for parents (comparison page) | none (no cloud sync) | not stated | share URL, print |
-| Norwegian UI | no (German available) | no | no | English listing | yes | not checked |
+| Norwegian UI | no (German available) | no | no | English listing | yes | no: UI strings are English, no i18n found in `src` |
 
 ## What is uncertain or was not found
 
 - **How Norwegian volunteer coaches actually work today.** No collected page gives survey or interview data on handwritten notes, Excel or WhatsApp use for under-15 football or handball in the Nordics. The practice claims above come from vendors and from non-Nordic sources. The team's own answer (everything manual: Excel, handwritten notes) is the only Nordic signal.
 - **Handball specifics.** Nothing on handball rotation norms (for example unlimited flying substitutions, or whether playing-time fairness is a concern in this age group) was found.
-- **Pricing and Nordic coverage.** Prices come from one vendor comparison checked in October 2026; no Nordic-language app other than the small open-source one was found. Spond's Nordic position is not established by these pages.
+- **Pricing and Nordic coverage.** Prices come from one vendor comparison (ClipItCoach, retrieved 2026-11-16; the page's own date was not stated, so they may be older); no Nordic-language app other than the small open-source one was found. Spond's Nordic position is not established by these pages.
 - **Feature gaps in the table** ("not stated") mean the fetched page was silent, not that the feature is absent. Two app-store pages (Google Play) were too large to fetch. The SubTime page fetched held only navigation text.
 - **Most comparison material is published by vendors** (Pitch Planner, ClipItCoach, Coach Meister) on their own or rivals' products. A fetched Excel-template page (beeclassifieds) held no usable content.
 

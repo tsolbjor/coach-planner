@@ -8,7 +8,7 @@ Apps in this niche pitch the plan as something to show parents (a playing-time r
 
 ## Decide whether to support live in-match substitution tracking
 Labels: discovery
-Every comparable rotation app collected offers a match clock with per-player minutes and re-planning after injury or late arrival, and vendors present this as the main reason to leave paper and spreadsheets. The product owner should decide whether coach-planner stays a pre-match planner or adds this. Rests on https://pitch-planner.app/soccer-substitution-tracker-comparison/ and https://www.subnowapp.com/ (2026-11-16).
+Most comparable rotation apps collected offer a match clock with per-player minutes and re-planning after injury or late arrival, and vendors present this as the main reason to leave paper and spreadsheets. The product owner should decide whether coach-planner stays a pre-match planner or adds this. Rests on https://pitch-planner.app/soccer-substitution-tracker-comparison/ and https://www.subnowapp.com/ (2026-11-16).
 
 ## Check that late arrivals and injuries can be handled by re-planning the remaining match
 Labels: discovery
@@ -16,11 +16,11 @@ SubNow and Coach Meister advertise recalculating the plan when players arrive la
 
 ## Support several teams and per-team squads
 Labels: enhancement
-A Norwegian CoachAny review asks for several teams, and the Norwegian open-source spilletid keeps separate squads and minutes per team. Check whether coach-planner covers coaches with two teams. One review is thin evidence. Rests on https://apps.apple.com/no/app/coachany/id987231566 and https://github.com/williamwmy/spilletid (2026-11-16).
+A Norwegian CoachAny review asks for several teams, and the Norwegian open-source spilletid keeps separate squads and minutes per team. Checked in the repo: there is no team concept; each saved plan or tournament carries its own roster, so a coach with two teams keeps separate plans and re-enters players. One review is thin evidence. Rests on https://apps.apple.com/no/app/coachany/id987231566 and https://github.com/williamwmy/spilletid (2026-11-16).
 
 ## Show season or tournament minutes per player
 Labels: enhancement
-Pitch Planner and the spilletid app give cumulative minutes across matches, and Fairtime builds its pitch around a season record. Consider whether coach-planner should surface this across plans. Rests on https://pitch-planner.app/ and https://fairtime.football/ (2026-11-16).
+Pitch Planner and the spilletid app give cumulative minutes across matches, and Fairtime builds its pitch around a season record. Checked in the repo: tournament plans share one roster across matches, but no cumulative minutes across plans or a season were found. Consider whether to surface this. Rests on https://pitch-planner.app/ and https://fairtime.football/ (2026-11-16).
 
 ## Research handball rotation needs directly
 Labels: discovery
